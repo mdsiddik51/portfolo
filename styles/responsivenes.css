@@ -1,0 +1,15 @@
+/* web first degine */
+/* laptop device */
+@media screen and (max-width:1200px){}
+/* tablet device */
+@media screen and (max-width:992px){}
+/* big-mobile */
+@media screen and (max-width:768px){}
+/* narmal devide */
+@media screen and (max-width:576px){}
+/* device spcifice media query */
+@media screen and (min-width:576px) abd (max-width:992px){}
+
+/* devchaleng webside to leren web responsibility */
+
+/* programmin hero github responsive webpage chalenge to get in nex level */
